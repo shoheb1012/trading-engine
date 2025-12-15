@@ -1,0 +1,43 @@
+Metric,Value
+Execution Timestamp,2025-12-12 12:07:44
+,
+ORDER STATISTICS,
+Total Orders Submitted,20000
+Valid Orders,14724
+Rejected Orders,5276
+Rejection Rate,26.38%
+,
+MATCHING STATISTICS,
+Total Trades Executed,7351
+Orders Matched (Fully/Partially),7379
+Orders Unmatched,7348
+Match Rate,50.12%
+,
+TRADE VALUE STATISTICS,
+Total Trade Value,$38780818.52
+Total Quantity Executed,901480
+Average Trade Value,$5275.58
+,
+BREAKDOWN BY TRADE TYPE,
+EQUITY - Total Orders,4990
+EQUITY - Matched Orders,2506 (50.22%)
+EQUITY - Unmatched Orders,2485
+EQUITY - Trades Executed,2501
+EQUITY - Total Trade Value,$29774991.13
+,
+FOREX - Total Orders,5049
+FOREX - Matched Orders,2521 (49.93%)
+FOREX - Unmatched Orders,2529
+FOREX - Trades Executed,2519
+FOREX - Total Trade Value,$1863754.18
+,
+CRYPTO - Total Orders,4685
+CRYPTO - Matched Orders,2352 (50.20%)
+CRYPTO - Unmatched Orders,2334
+CRYPTO - Trades Executed,2331
+CRYPTO - Total Trade Value,$7142073.21
+,
+REJECTION REASONS,
+DataValidator,1000
+AmountValidator,2276
+CountryValidator,2000
